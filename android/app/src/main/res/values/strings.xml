@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">DepotKu</string>
+    <string name="title_activity_main">DepotKu</string>
+    <string name="package_name">com.depotku.app</string>
+    <string name="custom_url_scheme">com.depotku.app</string>
+</resources>
